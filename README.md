@@ -2,6 +2,7 @@
 
 <div align="center">
 
+
 **A full-featured Java-based Online Shopping Web Application built with JSP, Servlets, JDBC, and MySQL.**
 
 </div>
@@ -12,7 +13,7 @@
 
 The **Online Shopping Application** is a Java web-based e-commerce platform that allows users to browse products, manage a cart, place orders, and track their shopping activity — all through a clean web interface powered by **JSP & Servlets**.
 
-The project follows the **JSP-based Web Application** architectural pattern for clean code organization, separation of concerns, and maintainability.
+The project follows a **JSP-based Model 1 architecture** where JSP pages handle both the UI rendering and business logic, keeping the application simple and beginner-friendly.
 
 > 🛍️ *Browse. Add. Buy. Repeat.*
 
@@ -44,7 +45,7 @@ The project follows the **JSP-based Web Application** architectural pattern for 
 | **Backend** | Java, Servlets, JDBC |
 | **Database** | MySQL |
 | **Server** | Apache Tomcat |
-| **Architecture** | MVC (Model-View-Controller) |
+| **Architecture** | JSP Model 1 |
 
 ---
 
@@ -204,13 +205,13 @@ http://localhost:8080/OnlineShoppingApplication
 
 ## 🔥 Key Concepts Used
 
-### 🏗️ MVC Architecture
+### 🖥️ JSP-Based Architecture (Model 1)
 - **View** → JSP pages render the UI
-- **Controller** → Servlets handle business logic
-- **Model** → Java classes & JDBC manage data
+- **Action JSPs** → Handle form submissions and business logic (e.g. `loginAction.jsp`, `signupAction.jsp`)
+- All logic is managed directly within JSP pages without separate Servlet controllers
 
 ### 🔗 JDBC Connectivity
-Connects the Java application with the MySQL database using `DriverManager` and `ConnectionProvider`.
+Connects the Java application with the MySQL database using `DriverManager` and `ConnectionProvider.java`.
 
 ### 🔐 Session Management
 Tracks and maintains logged-in user state securely across pages using `HttpSession`.
@@ -237,8 +238,8 @@ Fully implemented Create, Read, Update, and Delete functionality across all modu
 
 Through this project, the following skills were developed:
 
-- ✅ Java Web Development (JSP & Servlets)
-- ✅ MVC Architecture Implementation
+- ✅ Java Web Development (JSP & JDBC)
+- ✅ JSP Model 1 Architecture
 - ✅ JDBC Connectivity with MySQL
 - ✅ MySQL Database Design & Handling
 - ✅ HTTP Session Tracking
@@ -257,6 +258,7 @@ Java Developer | Android & React Native Enthusiast | Passionate about Full Stack
 LinkedIn: https://www.linkedin.com/in/sakshi40765/ 
 GitHub: https://github.com/SakshiOfficial27 
 Email: chavhansakshi14@gmail.com
+
 
 ---
 
