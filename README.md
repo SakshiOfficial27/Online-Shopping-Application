@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**A full-featured Java-based Online Shopping Web Application built with JSP, Servlets, JDBC, and MySQL — following MVC Architecture.**
+**A full-featured Java-based Online Shopping Web Application built with JSP, Servlets, JDBC, and MySQL.**
 
 </div>
 
@@ -12,7 +12,7 @@
 
 The **Online Shopping Application** is a Java web-based e-commerce platform that allows users to browse products, manage a cart, place orders, and track their shopping activity — all through a clean web interface powered by **JSP & Servlets**.
 
-The project follows the **MVC (Model-View-Controller)** architectural pattern for clean code organization, separation of concerns, and maintainability.
+The project follows the **JSP-based Web Application** architectural pattern for clean code organization, separation of concerns, and maintainability.
 
 > 🛍️ *Browse. Add. Buy. Repeat.*
 
